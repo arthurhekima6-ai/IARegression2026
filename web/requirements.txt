@@ -1,6 +1,5 @@
 scikit-lear
 pandas
 numpy
-pickle
 flask
 gunicorn
